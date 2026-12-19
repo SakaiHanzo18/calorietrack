@@ -1,16 +1,15 @@
-ENG
-# calorietrack
-CalorieTrack is a simple Progressive Web App (PWA) for tracking daily calorie intake and monitoring nutrition.
+# CalorieTrack
 
-Users can calculate their daily calorie goals, log meals, track calories, and monitor protein, fat, and carbohydrate intake.
+CalorieTrack — веб-приложение для ведения дневника питания и контроля калорий.
 
-The app features a clean, responsive interface, local data storage, and basic offline support. It can be installed on mobile devices and used like a regular application.
+В приложении можно:
+- рассчитывать ориентировочную дневную норму калорий;
+- добавлять продукты и распределять их по приёмам пищи;
+- отслеживать калории, белки, жиры и углеводы;
+- сохранять записи в браузере и пользоваться приложением офлайн.
 
+## Запуск
 
-RUS
-# calorietrack
-CalorieTrack — это простое прогрессивное веб-приложение (PWA) для учёта ежедневного потребления калорий и контроля питания.
+Откройте `index.html` в браузере или разместите файлы на статическом хостинге. Для установки приложения на устройство нужен HTTPS.
 
-Пользователи могут рассчитывать свою дневную норму калорий, добавлять приёмы пищи, отслеживать потребление калорий, а также контролировать количество белков, жиров и углеводов.
-
-Приложение имеет удобный адаптивный интерфейс, локальное хранение данных и базовую поддержку офлайн-режима. Его можно установить на мобильное устройство и использовать как обычное приложение.
+Данные хранятся локально в браузере и не синхронизируются между устройствами.
